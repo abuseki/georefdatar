@@ -10,6 +10,8 @@
 #' *  `ppm= wt% * 10000`
 #' *  `ppm= ppb / 1000`
 #'
+#' The unit of Se is given as ppm in the source table. This is taken as a misprint for ppb and was corrected.
+#'
 #' @format A data frame with 1 row and `r ncol(CC_Upper__Taylor_McLennan__1995)` element concentrations in ppm. These elements are:\cr
 #' `r paste(colnames(CC_Upper__Taylor_McLennan__1995), collapse= ', ')`
 #'
@@ -37,6 +39,8 @@
 #' *  `ppm= wt% * 10000`
 #' *  `ppm= ppb / 1000`
 #'
+#' The unit of Se is given as ppm in the source table. This is taken as a misprint for ppb and was corrected.
+#'
 #' @format A data frame with 1 row and `r ncol(CC_Bulk__Taylor_McLennan__1995)` element concentrations in ppm. These elements are:\cr
 #' `r paste(colnames(CC_Bulk__Taylor_McLennan__1995), collapse= ', ')`
 #'
@@ -63,6 +67,8 @@
 #' This conversion was done using:
 #' *  `ppm= wt% * 10000`
 #' *  `ppm= ppb / 1000`
+#'
+#' The unit of Se is given as ppm in the source table. This is taken as a misprint for ppb and was corrected.
 #'
 #' @format A data frame with 1 row and `r ncol(CC_Lower__Taylor_McLennan__1995)` element concentrations in ppm. These elements are:\cr
 #' `r paste(colnames(CC_Lower__Taylor_McLennan__1995), collapse= ', ')`
