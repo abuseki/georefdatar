@@ -15,6 +15,9 @@
 # * ppm= wt% * 10000
 # * ppm= ppb / 1000
 #
+# The source table has Se in ppm. This is taken as a misprint for ppb: Rudnick & Gao
+# quote the same estimate as 0.05 ug/g.
+#
 
 CC__Taylor_McLennan__1995 <- read.csv("data-raw/CC__Taylor_McLennan__1995.csv")
 

@@ -24,6 +24,8 @@ This conversion was done using:
 \item \verb{ppm= wt\% * 10000}
 \item \code{ppm= ppb / 1000}
 }
+
+The unit of Se is given as ppm in the source table. This is taken as a misprint for ppb and was corrected.
 }
 \references{
 {

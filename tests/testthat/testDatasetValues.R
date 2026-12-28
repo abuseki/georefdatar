@@ -22,6 +22,7 @@ test_that('GALE__2013 is OK', {
 
 test_that('Taylor_McLennan__1995 is OK', {
   expect_equal(CC_Bulk__Taylor_McLennan__1995$Li, 13)
+  expect_equal(CC_Bulk__Taylor_McLennan__1995$Se, 50E-3)
   expect_equal(CC_Bulk__Taylor_McLennan__1995$Na, 2.30E4)
   expect_equal(CC_Bulk__Taylor_McLennan__1995$Cr, 185)
   expect_equal(CC_Bulk__Taylor_McLennan__1995$In, 50E-3)
@@ -29,6 +30,7 @@ test_that('Taylor_McLennan__1995 is OK', {
   expect_equal(CC_Bulk__Taylor_McLennan__1995$Tl, 360E-3)
 
   expect_equal(CC_Lower__Taylor_McLennan__1995$Zr, 70)
+  expect_equal(CC_Lower__Taylor_McLennan__1995$Se, 50E-3)
   expect_equal(CC_Lower__Taylor_McLennan__1995$Nd, 12.7)
   expect_equal(CC_Lower__Taylor_McLennan__1995$Tl, 230E-3)
   expect_equal(CC_Lower__Taylor_McLennan__1995$Ir, 0.13E-3)
@@ -37,6 +39,7 @@ test_that('Taylor_McLennan__1995 is OK', {
 
   expect_equal(CC_Upper__Taylor_McLennan__1995$Tm, 0.33)
   expect_equal(CC_Upper__Taylor_McLennan__1995$As, 1.5)
+  expect_equal(CC_Upper__Taylor_McLennan__1995$Se, 50E-3)
   expect_equal(CC_Upper__Taylor_McLennan__1995$Ni, 20)
   expect_equal(CC_Upper__Taylor_McLennan__1995$Ce, 64)
   expect_equal(CC_Upper__Taylor_McLennan__1995$Zn, 71)
