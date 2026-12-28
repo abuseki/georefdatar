@@ -148,3 +148,9 @@ test_that('DM__Salters_Stracke__2004 is OK', {
   expect_equal(DM__Salters_Stracke__2004$Pb, 23.2)
   expect_equal(DM__Salters_Stracke__2004$U, 4.7)
 })
+
+test_that('decayConstants is OK', {
+  # Uncertainity of decay constant of Ar39 was corrected by (@Nezhinskiy, #1)
+  expect_equal(decayConstants[decayConstants$name =="Ar39",]$err, 2.9E-5)
+})
+
