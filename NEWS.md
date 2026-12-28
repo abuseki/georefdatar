@@ -3,7 +3,7 @@
 ## georefdatar 0.7.2.9001
 
 Corrected Se in the three Taylor_McLennan__1995 datasets (0.05 ppm, was 50 ppm)
-and the uncertainty of the decay constant of Ar39.
+and the uncertainty of the decay constant of Ar39. (thanks @Nezhinskiy, #1)
 
 ## georefdatar 0.7.0.9001
 
